@@ -27,6 +27,7 @@ The shortcode works in the block editor (Shortcode block) and in Elementor (Shor
 
 - **Audio:** `https://streaming.live365.com/<station>`, the same MP3 stream the Live365 embed uses. In-stream ads stay in.
 - **Now playing:** `/wp-json/srr-retro/v1/now/<station>` is a cached (15 s) proxy of `https://api.live365.com/station/<station>`, polled every 20 s while the tab is visible.
+- **Live VU meters:** the cassette and reel-to-reel meters follow the stream's real left and right levels through the Web Audio API. The radio glow, jukebox lights and 8-track speedometer react to the music too. If the stream can't be measured (no CORS), the meters fall back to an animation and playback is unaffected.
 - The visitor's chosen face is remembered in their browser. Animations stop for visitors who prefer reduced motion.
 - If the station setting is ever blank, the plugin falls back to `a48211`.
 
@@ -38,4 +39,4 @@ The shortcode works in the block editor (Shortcode block) and in Elementor (Shor
 | `srr-retro-player/faces/*.php` | Markup for each of the six faces |
 | `srr-retro-player/assets/player.js` | Play/stop, volume, now-playing polling, face switching |
 | `srr-retro-player/assets/player.css` | Styles for all faces |
-| `srr-retro-player.zip` | Ready-to-upload build of version 1.0.1 |
+| `srr-retro-player.zip` | Ready-to-upload build of version 1.1.0 |
