@@ -130,15 +130,12 @@
 .srr-eighttrack .e-bal span i{position:absolute;left:50%;top:-3px;bottom:-3px;width:10px;margin-left:-5px;border-radius:2px;background:linear-gradient(90deg,#ddd,#fff 40%,#999)}
 .srr-eighttrack .e-lr{display:flex;justify-content:space-between;width:70%}
 .srr-eighttrack .e-slot{height:30px;border-radius:3px 3px 0 0;background:linear-gradient(#0c0c0c,#262626);box-shadow:inset 0 0 0 2px #7a7a75}
-.srr-eighttrack .e-cart{position:relative;z-index:2;width:72%;margin:-18px 4% 0 auto;transform:translateY(5px);transition:transform .4s cubic-bezier(.2,.8,.2,1);border-radius:3px 3px 6px 6px;background:#f1edd8;padding:4px;box-shadow:0 10px 14px rgba(0,0,0,.35),inset 0 -3px 0 #d6d0b4}
+.srr-eighttrack .e-cart{position:relative;z-index:2;width:72%;margin:-18px 4% 0 auto;transform:translateY(5px);transition:transform .4s cubic-bezier(.2,.8,.2,1);border-radius:3px 3px 6px 6px;background:repeating-linear-gradient(90deg,#ece7cf 0 3px,#e0dabe 3px 5px) top/100% 18px no-repeat,#f1edd8;padding:20px 5px 5px;box-shadow:0 10px 14px rgba(0,0,0,.35),inset 0 -3px 0 #d6d0b4}
 .is-playing .srr-eighttrack .e-cart{transform:translateY(0)}
 .is-clunk .srr-eighttrack .e-cart{animation:srr-clunk .35s ease-out}
-.srr-eighttrack .e-art{height:62px;border-radius:2px;overflow:hidden;background:linear-gradient(110deg,#ffe94a,#7ad04f 45%,#3c8fd6)}
-.srr-eighttrack .e-art .srr-art{opacity:.92}
-.srr-eighttrack .e-label{display:grid;grid-template-columns:minmax(0,1fr) auto;margin-top:4px;border-radius:2px;background:#f4ec7a;box-shadow:inset 0 0 0 1px #c9bf4a;font-size:13px;color:#2a2410}
-.srr-eighttrack .e-txt{padding:6px 10px;min-width:0}
-.srr-eighttrack .e-txt small{display:block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
-.srr-eighttrack .e-cat{display:grid;place-items:center;padding:0 12px;border-left:1px solid #c9bf4a;font:700 11px system-ui;letter-spacing:.04em}
+.srr-eighttrack .e-label{padding:12px 14px;border-radius:2px;background:#f4ec7a;box-shadow:inset 0 0 0 1px #c9bf4a;color:#2a2410;text-align:center}
+.srr-eighttrack .e-label .srr-title{font-size:17px}
+.srr-eighttrack .e-label .srr-artist{font-size:14px;margin-top:2px}
 
 /* ===== Cassette deck ===== */
 .srr-cassette .c-deck{background:linear-gradient(#e6e6e6,#b4b4b4);border-radius:12px;padding:16px;box-shadow:inset 0 0 0 2px #f6f6f6,0 12px 22px rgba(0,0,0,.3)}

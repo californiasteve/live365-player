@@ -15,7 +15,6 @@
 		</div>
 	</div>
 	<div class="e-cart">
-		<div class="e-art"><?php echo $art; ?></div>
-		<div class="e-label"><div class="e-txt"><small><?php echo $station_name; ?></small><?php echo $track; ?></div><div class="e-cat">SRR 12</div></div>
+		<div class="e-label"><?php echo $track; ?></div>
 	</div>
 </div>
