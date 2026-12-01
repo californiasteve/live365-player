@@ -1,6 +1,5 @@
 <?php defined( 'ABSPATH' ) || exit; ?>
 <div class="srr-eighttrack">
-	<div class="e-housing" aria-hidden="true"></div>
 	<div class="e-face">
 		<div class="e-row">
 			<?php echo $play; ?>
