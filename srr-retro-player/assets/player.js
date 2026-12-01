@@ -98,13 +98,13 @@
 			root.style.setProperty('--srr-level', ((l + r) / 2).toFixed(3));
 		}
 
-		// RMS of one channel mapped from -30 dB..0 dB to 0..1, with VU-style rise and fall.
+		// RMS of one channel mapped from -32 dBFS..-14 dBFS to 0..1 (typical stream music swings the needle around the middle), with VU-style rise and fall.
 		function level(an, prev) {
 			var buf = meter.buf, sum = 0, i;
 			an.getFloatTimeDomainData(buf);
 			for (i = 0; i < buf.length; i++) { sum += buf[i] * buf[i]; }
 			var db = 20 * Math.log10(Math.sqrt(sum / buf.length) + 1e-6);
-			var v = Math.min(1, Math.max(0, (db + 30) / 30));
+			var v = Math.min(1, Math.max(0, (db + 32) / 18));
 			return prev + (v - prev) * (v > prev ? 0.35 : 0.1);
 		}
 
