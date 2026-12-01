@@ -11,10 +11,7 @@
 		</div>
 		<div class="e-lower">
 			<div class="e-bal" aria-hidden="true"><small><?php esc_html_e( 'Balance', 'srr-retro-player' ); ?></small><span><i></i></span><small class="e-lr"><b>L</b><b>R</b></small></div>
-			<div class="e-slot"></div>
+			<div class="e-slot"><div class="e-cart"><div class="e-label"><?php echo $track; ?></div></div></div>
 		</div>
-	</div>
-	<div class="e-cart">
-		<div class="e-label"><?php echo $track; ?></div>
 	</div>
 </div>

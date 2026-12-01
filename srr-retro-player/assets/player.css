@@ -101,7 +101,7 @@
 .srr-turntable .t-sleeve .srr-title{font-size:18px}
 
 /* ===== 8-track in the car ===== */
-.srr-eighttrack{--chrome:linear-gradient(#f4f4f2,#c9c9c4 45%,#9d9d97 55%,#e2e2de);color:#2b2b2b;padding-bottom:8px}
+.srr-eighttrack{--chrome:linear-gradient(#f4f4f2,#c9c9c4 45%,#9d9d97 55%,#e2e2de);color:#2b2b2b;padding-bottom:4px}
 .srr-eighttrack .e-housing{position:relative;height:58px;margin:0 9%;border-radius:6px 6px 0 0;background:linear-gradient(#3a3d3a,#202220);box-shadow:inset 0 2px 0 rgba(255,255,255,.08)}
 .srr-eighttrack .e-housing i{position:absolute;top:8px;width:13%;height:30px;border-radius:3px;background:linear-gradient(#5a5e5a,#3c3f3c);box-shadow:inset 0 0 0 2px #2a2c2a}
 .srr-eighttrack .e-housing i:first-child{left:-9%}.srr-eighttrack .e-housing i:last-child{right:-9%}
@@ -129,9 +129,8 @@
 .srr-eighttrack .e-bal span{position:relative;width:70%;height:22px;border-radius:2px;background:repeating-linear-gradient(#666 0 2px,#bbb 2px 4px)}
 .srr-eighttrack .e-bal span i{position:absolute;left:50%;top:-3px;bottom:-3px;width:10px;margin-left:-5px;border-radius:2px;background:linear-gradient(90deg,#ddd,#fff 40%,#999)}
 .srr-eighttrack .e-lr{display:flex;justify-content:space-between;width:70%}
-.srr-eighttrack .e-slot{height:30px;border-radius:3px 3px 0 0;background:linear-gradient(#0c0c0c,#262626);box-shadow:inset 0 0 0 2px #7a7a75}
-.srr-eighttrack .e-cart{position:relative;z-index:2;width:72%;margin:-18px 4% 0 auto;transform:translateY(5px);transition:transform .4s cubic-bezier(.2,.8,.2,1);border-radius:3px 3px 6px 6px;background:repeating-linear-gradient(90deg,#ece7cf 0 3px,#e0dabe 3px 5px) top/100% 18px no-repeat,#f1edd8;padding:20px 5px 5px;box-shadow:0 10px 14px rgba(0,0,0,.35),inset 0 -3px 0 #d6d0b4}
-.is-playing .srr-eighttrack .e-cart{transform:translateY(0)}
+.srr-eighttrack .e-slot{padding:6px 6px 0;border-radius:3px 3px 0 0;background:linear-gradient(#0c0c0c,#262626);box-shadow:inset 0 0 0 2px #7a7a75}
+.srr-eighttrack .e-cart{padding:6px;border-radius:3px 3px 0 0;background:#f1edd8;box-shadow:inset 0 0 0 1px #d6d0b4}
 .is-clunk .srr-eighttrack .e-cart{animation:srr-clunk .35s ease-out}
 .srr-eighttrack .e-label{padding:12px 14px;border-radius:2px;background:#f4ec7a;box-shadow:inset 0 0 0 1px #c9bf4a;color:#2a2410;text-align:center}
 .srr-eighttrack .e-label .srr-title{font-size:17px}
@@ -193,10 +192,10 @@
 .srr-rp.has-live-vu.is-playing .srr-jukebox .j-neon{opacity:calc(.55 + .45 * var(--srr-level))}
 .srr-rp.has-live-vu.is-playing .srr-jukebox .j-tube{box-shadow:inset 0 0 0 3px rgba(255,255,255,.45),0 0 calc(4px + 16px * var(--srr-level)) rgba(255,200,120,calc(.2 + .6 * var(--srr-level)))}
 
-@keyframes srr-clunk{0%{transform:translateY(0)}40%{transform:translateY(7px)}100%{transform:translateY(0)}}
+@keyframes srr-clunk{0%{transform:translateY(0)}40%{transform:translateY(-3px)}100%{transform:translateY(0)}}
 @keyframes srr-spin{to{transform:rotate(360deg)}}
 @keyframes srr-hue{to{filter:hue-rotate(360deg)}}
 @keyframes srr-bubble{from{transform:translate(0,0);opacity:0}8%{opacity:.9}35%{transform:translate(2px,-90px)}65%{transform:translate(-2px,-170px)}92%{opacity:.8}to{transform:translate(1px,-260px);opacity:0}}
 @keyframes srr-vu{from{transform:rotate(calc(-35deg + 20deg * var(--srr-vol)))}to{transform:rotate(calc(-10deg + 45deg * var(--srr-vol)))}}
 @media (prefers-reduced-motion:reduce){.srr-rp *{animation:none!important;transition:none!important}}
-@media (max-width:480px){.srr-rp{font-size:14px}.srr-rp .srr-play{width:48px;height:48px}.srr-radio{border-radius:32px;padding:16px}.srr-eighttrack .e-prog{margin-left:0}.srr-eighttrack .e-cart{width:86%}.srr-eighttrack .e-lower{grid-template-columns:22% minmax(0,1fr)}.srr-turntable .t-controls{position:static;width:auto;grid-auto-flow:column;align-items:center;margin-top:0}.srr-turntable .t-plinth{aspect-ratio:auto;padding-top:calc(62% + 10%)}}
+@media (max-width:480px){.srr-rp{font-size:14px}.srr-rp .srr-play{width:48px;height:48px}.srr-radio{border-radius:32px;padding:16px}.srr-eighttrack .e-prog{margin-left:0}.srr-eighttrack .e-lower{grid-template-columns:22% minmax(0,1fr)}.srr-turntable .t-controls{position:static;width:auto;grid-auto-flow:column;align-items:center;margin-top:0}.srr-turntable .t-plinth{aspect-ratio:auto;padding-top:calc(62% + 10%)}}
