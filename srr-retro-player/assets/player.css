@@ -181,7 +181,7 @@
 
 @keyframes srr-spin{to{transform:rotate(360deg)}}
 @keyframes srr-hue{to{filter:hue-rotate(360deg)}}
-@keyframes srr-bubble{from{transform:translate(0,0);opacity:0}12%{opacity:.9}35%{transform:translate(2px,-55px)}65%{transform:translate(-2px,-110px)}90%{opacity:.8}to{transform:translate(1px,-170px);opacity:0}}
+@keyframes srr-bubble{from{transform:translate(0,0);opacity:0}8%{opacity:.9}35%{transform:translate(2px,-90px)}65%{transform:translate(-2px,-170px)}92%{opacity:.8}to{transform:translate(1px,-260px);opacity:0}}
 @keyframes srr-vu{from{transform:rotate(calc(-35deg + 20deg * var(--srr-vol)))}to{transform:rotate(calc(-10deg + 45deg * var(--srr-vol)))}}
 @keyframes srr-prog{0%{background:#f2c879;color:#2a1a0c;box-shadow:0 0 8px #f2c879}25%,100%{background:#3a2a1a;color:#7a5a3a;box-shadow:none}}
 @media (prefers-reduced-motion:reduce){.srr-rp *{animation:none!important;transition:none!important}}
