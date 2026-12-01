@@ -20,6 +20,9 @@
 		var liveVu = !!AC && !REDUCE;
 		var meter = null;
 		var heard = false;
+		// 8-track program light: steps 1 > 2 > 3 > 4 > 1 each time the song changes.
+		var prog = 1;
+		var songKey = null;
 
 		function q(sel) { return face.querySelector(sel); }
 
@@ -37,6 +40,17 @@
 
 		function paint(data) {
 			var cur = data && data.current ? data.current : {};
+			var key = (cur.title || '') + '|' + (cur.artist || '');
+			if (key !== '|' && key !== songKey) {
+				if (songKey !== null) {
+					prog = prog % 4 + 1;
+					root.classList.remove('is-clunk');
+					void root.offsetWidth; // restart the animation
+					root.classList.add('is-clunk');
+				}
+				songKey = key;
+				root.setAttribute('data-prog', prog);
+			}
 			var t = q('.srr-title'), a = q('.srr-artist'), img = q('.srr-art');
 			if (t && cur.title) { t.textContent = cur.title; }
 			if (a && cur.artist) { a.textContent = cur.artist; }
@@ -202,6 +216,7 @@
 
 		listen();
 		setLevels(0, 0);
+		root.setAttribute('data-prog', prog);
 
 		var saved = null;
 		try { saved = localStorage.getItem('srrRetroFace'); } catch (e) {}

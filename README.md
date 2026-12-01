@@ -39,4 +39,4 @@ The shortcode works in the block editor (Shortcode block) and in Elementor (Shor
 | `srr-retro-player/faces/*.php` | Markup for each of the six faces |
 | `srr-retro-player/assets/player.js` | Play/stop, volume, now-playing polling, face switching |
 | `srr-retro-player/assets/player.css` | Styles for all faces |
-| `srr-retro-player.zip` | Ready-to-upload build of version 1.1.0 |
+| `srr-retro-player.zip` | Ready-to-upload build of version 1.2.0 |
