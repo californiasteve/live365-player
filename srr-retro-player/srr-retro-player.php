@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Retro Stream Player for Live365
  * Description:       Plays a Live365 station with retro player faces: jukebox, turntable, 8-track car dash, cassette deck and vintage radio. Use the [retro_player] shortcode.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            12 Step Recovery Radio
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SRR_RP_VERSION', '1.1.0' );
+define( 'SRR_RP_VERSION', '1.2.0' );
 define( 'SRR_RP_URL', plugin_dir_url( __FILE__ ) );
 define( 'SRR_RP_DIR', plugin_dir_path( __FILE__ ) );
 

@@ -1,16 +1,16 @@
 <?php defined( 'ABSPATH' ) || exit; ?>
 <div class="srr-eighttrack">
-	<div class="e-dash">
-		<div class="e-gauge"><span class="e-needle"></span><small>MPH</small></div>
-		<div class="e-deck">
-			<div class="e-brand"><?php esc_html_e( 'Stereo 8', 'srr-retro-player' ); ?></div>
-			<div class="e-slot"><div class="e-cart"><div class="e-label"><small><?php echo $station_name; ?></small><?php echo $track; ?></div></div></div>
-			<div class="e-row">
-				<div class="e-prog" aria-hidden="true"><b>1</b><b>2</b><b>3</b><b>4</b></div>
-				<?php echo $play; ?>
-				<label class="e-vol"><span><?php esc_html_e( 'Volume', 'srr-retro-player' ); ?></span><?php echo $vol; ?></label>
-			</div>
+	<div class="e-face">
+		<div class="e-row">
+			<?php echo $play; ?>
+			<span class="e-key" aria-hidden="true"></span>
+			<label class="e-slide"><?php echo $vol; ?><span><b>L</b><?php esc_html_e( 'Volume', 'srr-retro-player' ); ?><b>H</b></span></label>
+			<div class="e-badge" aria-hidden="true"><?php esc_html_e( 'Stereo 8', 'srr-retro-player' ); ?></div>
+			<div class="e-prog" aria-hidden="true"><b><i></i>1</b><b><i></i>2</b><b><i></i>3</b><b><i></i>4</b></div>
 		</div>
-		<div class="e-gauge e-fuel"><span class="e-needle"></span><small>FUEL</small></div>
+		<div class="e-lower">
+			<div class="e-bal" aria-hidden="true"><small><?php esc_html_e( 'Balance', 'srr-retro-player' ); ?></small><span><i></i></span><small class="e-lr"><b>L</b><b>R</b></small></div>
+			<div class="e-slot"><div class="e-cart"><div class="e-label"><?php echo $track; ?></div></div></div>
+		</div>
 	</div>
 </div>
