@@ -78,6 +78,14 @@
 .is-playing .srr-jukebox .srr-ico{background:linear-gradient(90deg,#fff 0 35%,transparent 35% 65%,#fff 65%)}
 .srr-jukebox .j-lever{flex:1}
 .srr-jukebox .j-grille{height:70px;border-radius:8px;background:repeating-linear-gradient(90deg,#d9d9d9 0 3px,#3a1a0c 3px 12px);box-shadow:inset 0 0 0 4px #c0c0c0}
+.srr-jukebox .j-grille.j-vu{display:grid;gap:8px;align-content:center;padding:10px 16px;background:linear-gradient(#2a120a,#160904)}
+.srr-jukebox .j-bar{display:grid;grid-template-columns:12px minmax(0,1fr);align-items:center;gap:10px}
+.srr-jukebox .j-bar small{font:700 11px system-ui,sans-serif;color:#ffe9c8;text-align:center}
+.srr-jukebox .j-bar span{--lv:0;position:relative;display:block;height:16px;background:linear-gradient(90deg,#53e08a 0 62%,#ffe45c 62% 82%,#ff3b5c 82%);-webkit-mask:repeating-linear-gradient(90deg,#000 0 9px,transparent 9px 12px);mask:repeating-linear-gradient(90deg,#000 0 9px,transparent 9px 12px)}
+.srr-jukebox .j-bar span::after{content:"";position:absolute;top:0;bottom:0;right:0;width:calc(100% - 100% * var(--lv));background:rgba(22,9,4,.85)}
+.srr-jukebox .j-bar+.j-bar span{--lv:0}
+.is-playing .srr-jukebox .j-bar span::after{animation:srr-jvu .45s ease-in-out infinite alternate}
+.is-playing .srr-jukebox .j-bar+.j-bar span::after{animation-duration:.38s}
 .srr-jukebox .j-base{height:16px;margin:0 3%;border-radius:0 0 8px 8px;background:linear-gradient(#c0c0c0,#7a7a7a)}
 
 /* ===== Turntable ===== */
@@ -186,6 +194,9 @@
 .srr-rp.has-live-vu .c-meter span,.srr-rp.has-live-vu .rr-meter span{animation:none!important;transition:transform .05s linear;transform:rotate(calc(-40deg + 80deg * var(--srr-l)))}
 .srr-rp.has-live-vu .c-meter+.c-meter span,.srr-rp.has-live-vu .rr-meter+.rr-meter span{transform:rotate(calc(-40deg + 80deg * var(--srr-r)))}
 .srr-rp.has-live-vu.is-playing .srr-radio .r-panel{box-shadow:0 0 calc(10px + 30px * var(--srr-level)) rgba(255,214,140,calc(.15 + .5 * var(--srr-level))),inset 0 0 18px rgba(255,214,140,calc(.08 + .25 * var(--srr-level)))}
+.srr-rp.has-live-vu .srr-jukebox .j-bar span{--lv:var(--srr-l)}
+.srr-rp.has-live-vu .srr-jukebox .j-bar+.j-bar span{--lv:var(--srr-r)}
+.srr-rp.has-live-vu .srr-jukebox .j-bar span::after{animation:none!important;transition:width .05s linear}
 .srr-rp.has-live-vu.is-playing .srr-jukebox .j-neon{opacity:calc(.55 + .45 * var(--srr-level))}
 .srr-rp.has-live-vu.is-playing .srr-jukebox .j-tube{box-shadow:inset 0 0 0 3px rgba(255,255,255,.45),0 0 calc(4px + 16px * var(--srr-level)) rgba(255,200,120,calc(.2 + .6 * var(--srr-level)))}
 
@@ -193,6 +204,7 @@
 @keyframes srr-spin{to{transform:rotate(360deg)}}
 @keyframes srr-hue{to{filter:hue-rotate(360deg)}}
 @keyframes srr-bubble{from{transform:translate(0,0);opacity:0}8%{opacity:.9}35%{transform:translate(2px,-90px)}65%{transform:translate(-2px,-170px)}92%{opacity:.8}to{transform:translate(1px,-260px);opacity:0}}
+@keyframes srr-jvu{from{width:calc(75% - 25% * var(--srr-vol))}to{width:calc(35% - 25% * var(--srr-vol))}}
 @keyframes srr-vu{from{transform:rotate(calc(-35deg + 20deg * var(--srr-vol)))}to{transform:rotate(calc(-10deg + 45deg * var(--srr-vol)))}}
 @media (prefers-reduced-motion:reduce){.srr-rp *{animation:none!important;transition:none!important}}
 @media (max-width:480px){.srr-rp{font-size:14px}.srr-rp .srr-play{width:48px;height:48px}.srr-radio{border-radius:32px;padding:16px}.srr-eighttrack .e-prog{margin-left:0}.srr-eighttrack .e-lower{grid-template-columns:22% minmax(0,1fr)}.srr-turntable .t-controls{position:static;width:auto;grid-auto-flow:column;align-items:center;margin-top:0}.srr-turntable .t-plinth{aspect-ratio:auto;padding-top:calc(62% + 10%)}}
